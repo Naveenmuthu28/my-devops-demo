@@ -1,1 +1,2 @@
 "Line from branch B" 
+"Line from branch A" 
